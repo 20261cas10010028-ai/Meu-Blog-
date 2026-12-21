@@ -7,15 +7,26 @@
 <meta name="description" content="Instalação e manutenção elétrica, instalação e higienização de ar-condicionado inverter em Corbélia e região. Orçamento rápido pelo WhatsApp.">
 <link rel="icon" href="logo_icone.png">
 <link rel="stylesheet" href="Style.css?v=3">
+<script>
+/* Tema de Natal: liga sozinho até 25/12/2026 e desliga a partir de 26/12 (horário de Brasília) */
+if(new Date()<new Date('2026-12-26T00:00:00-03:00'))document.documentElement.classList.add('natal');
+</script>
 </head>
 <body>
+
+<nav class="topo">
+  <a href="#" class="marca"><span class="logo-natal mini"><img src="logo_fmoraes_redonda.jpg" alt=""><img src="gorro_natal.png" alt="" class="gorro"></span><span>F. MORAES</span></a>
+  <a href="https://wa.me/5545998404286" class="topo-btn">Orçamento</a>
+  <div class="pisca" aria-hidden="true"></div>
+</nav>
 
 <!-- HERO -->
 <header class="hero">
   <div class="hero-bg"></div>
   <div class="hero-content">
-    <img src="logo_fmoraes_redonda.jpg" alt="F. Moraes Instalações e Climatização" class="hero-logo">
+    <span class="logo-natal"><img src="logo_fmoraes_redonda.jpg" alt="F. Moraes Instalações e Climatização" class="hero-logo"><img src="gorro_natal.png" alt="" class="gorro"></span>
     <h1>Elétrica &amp;<br>Ar-condicionado<br><span>sem dor de cabeça</span></h1>
+    <p class="boas-festas">🎄 Boas festas! A F. Moraes deseja um Feliz Natal e um próspero Ano Novo</p>
     <p>Instalação, manutenção e higienização com segurança e normas técnicas — atendendo Corbélia e região.</p>
     <a href="https://wa.me/5545998404286" class="hero-cta">📲 Pedir orçamento no WhatsApp</a>
   </div>
@@ -264,5 +275,13 @@
   <img src="whatsapp.png" alt="">
 </a>
 
+<!-- NATAL: neve caindo (apagar no fim do tema) -->
+<div class="neve" aria-hidden="true"></div>
+<script>
+(function(){if(!document.documentElement.classList.contains('natal'))return;if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var n=document.querySelector('.neve');for(var i=0;i<28;i++){var f=document.createElement('i');
+f.textContent=i%3?'•':'❄';f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*12)+'px';
+f.style.animationDuration=(9+Math.random()*10)+'s';f.style.animationDelay=(-Math.random()*18)+'s';f.style.opacity=.35+Math.random()*.5;n.appendChild(f);}})();
+</script>
 </body>
 </html>
