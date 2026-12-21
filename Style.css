@@ -64,7 +64,7 @@ a{color:inherit;}
   background:linear-gradient(180deg, rgba(15,18,24,0.55) 0%, rgba(15,18,24,0.72) 55%, rgba(15,18,24,0.97) 100%);
 }
 .hero-content{position:relative;z-index:2;padding:0 22px 44px;}
-.hero-logo{width:96px;height:96px;border-radius:50%;border:3px solid var(--copper);margin-bottom:22px;object-fit:cover;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,0.4);}
+.hero-logo{width:min(220px,60vw);height:auto;border-radius:18px;border:2px solid var(--copper);margin-bottom:22px;background:#111317;box-shadow:0 6px 18px rgba(0,0,0,0.4);}
 .hero h1{
   font-family:var(--font-display);font-weight:800;font-size:clamp(40px,11vw,64px);
   line-height:0.92;margin:0 0 14px;text-transform:uppercase;letter-spacing:-0.01em;
